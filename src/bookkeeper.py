@@ -5,10 +5,10 @@ from datetime import date
 DATA_FILE = "src/data.json"
 
 def load_books():
-    """Load books from JSON file."""
-    if not os.path.exists(DATA_FILE):
+    import os
+    if not os.path.exists(DATA_FILE) or os.path.getsize(DATA_FILE) == 0:
         return {}
-    with open(DATA_FILE, "r") as f:
+    with open(DATA_FILE, 'r') as f:
         return json.load(f)
 
 def save_books(books):
