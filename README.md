@@ -1,6 +1,8 @@
 # Bookkeeper
 
-A simple command-line tool for recording books you've read and storing notes, quotes, and insights from each book.
+Do you read books but struggle to remember the key insights weeks or months later? Bookkeeper solves this problem by providing a simple command-line tool for recording books you've read and capturing the most important notes, quotes, and insights from each one. Instead of letting those valuable lessons fade away, Bookkeeper keeps them organized and easily accessible.
+
+This tool helps you build a personal library of knowledge. Every time you finish a book, you can quickly add it to Bookkeeper along with your author information and reading date. As you read, you can jot down meaningful quotes, key takeaways, or personal reflections directly in the tool. Later, when you want to reference what you learned from a specific book, you can instantly pull up all your notes in one place. Books are automatically organized alphabetically, making it easy to browse your collection.
 
 ## Installation
 
